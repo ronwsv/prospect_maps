@@ -1,27 +1,219 @@
-nome,endereco,telefone,whatsapp
-Ferreiro Barber,"
-Av: São João, 1312 - República, São Paulo - SP, 01036-100",11949556369.0,https://wa.me/11949556369
-Com Navalha - Barbearia Brigadeiro,"
-Av. Brigadeiro Luís Antônio, 2463 - Bela Vista, São Paulo - SP, 01318-000",,
-Barbearia Smart Cut's - São Paulo - Vila Nova Conceição,"
-R. João Cachoeira, 1062 - Sobreloja - Vila Nova Conceição, São Paulo - SP, 04535-004",11930077198.0,https://wa.me/11930077198
-Barbearia São Miguel,"
-Praça Padre Aleixo Monteiro Mafra, 3A - São Miguel Paulista, São Paulo - SP, 08011-010",11943642412.0,https://wa.me/11943642412
-Barbearia Mister Barber | São Miguel,"
-R. José Otoni, 273 - São Miguel Paulista, São Paulo - SP, 08010-290",11932083966.0,https://wa.me/11932083966
-Tonsor - Barbearia na Vila Nova Conceição,"
-R. Comendador Miguel Calfat, 313 - Vila Nova Conceição, São Paulo - SP, 04537-081",11910991001.0,https://wa.me/11910991001
-Barbearia Retrô Gol,"
-R. Dr. Alceu de Campos Rodrigues, 400 - Vila Nova Conceição, São Paulo - SP, 04544-000",,
-Sorelle Salão de Beleza e Terapia Capilar,"
-R. Crisólita Rodrigues Pereira, 51 - São Miguel Paulista, São Paulo - SP, 08011-340",11988287400,https://wa.me/11988287400
-KG - Studio de Beleza & Barbearia,"
-Rua Serra Dourada,220, Calçadão, de - São Miguel Paulista, São Paulo - SP, 08010-000",,
-Robson Tenório Conceito&Beleza,"
-R. Osvaldo Santini, 157 - São Miguel Paulista, São Paulo - SP, 08011-290",11910153847,https://wa.me/11910153847
-CA Studio Beauty,"
-R. Washington Lopes, 520 - São Miguel Paulista, São Paulo - SP, 08020-340",11977252535,https://wa.me/11977252535
-Gio Estética Avançada São Miguel,"
-R. Beraldo Marcondes, 108 - Salão 3 - São Miguel Paulista, São Paulo - SP, 08010-070",,
-Ana Maria Centro de Beleza,"
-R. Moacir Dantas Itapicuru, 796 - São Miguel Paulista, São Paulo - SP, 08042-290",,
+nome,endereco,telefone,whatsapp,palavra_chave,cidade,bairro,data_coleta
+Salon Beauty Cidade Tiradentes,"
+R. Ernesto Cerreti, 584 - Cidade Tiradentes, São Paulo - SP, 08470-220",11996901504,https://wa.me/5511996901504,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:29:13
+MK Cabeleireiros,"
+R. Arnaldo Bonaventura, 599 - Cidade Tiradentes, São Paulo - SP, 08470-210",1121537476,https://wa.me/551121537476,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:29:20
+Salão de Beleza Novo Stilo,"
+R. Pedro Iovine, 164 - Cidade Tiradentes, São Paulo - SP, 08771-210",11996412091,https://wa.me/5511996412091,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:29:30
+Studio K,"
+R. Mauro de Almeida, 49 - Cidade Tiradentes, São Paulo - SP, 08471-430",11983342149,https://wa.me/5511983342149,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:29:38
+Joelma cabeleireira & Develyn Cabeleireira,"
+R. Dante Alderigo, 52 - Cidade Tiradentes, São Paulo - SP, 08470-795",11940050781,https://wa.me/5511940050781,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:29:45
+StudioJL | Beleza & Autoestima,"
+R. Apóstolo Tomé, 57 - Cidade Tiradentes, São Paulo - SP, 08475-220",11951435814,https://wa.me/5511951435814,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:29:53
+H.Hair Arte e Beleza Juntas,"
+R. dos Têxteis, 804 - Cidade Tiradentes, São Paulo - SP, 08490-600",11967515280,https://wa.me/5511967515280,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:30:04
+Salão Popular na Cidade Tiradentes - Ju Gonzaga,"
+R. Arnaldo Bonaventura, 627 - sala 3 - Cidade Tiradentes, São Paulo - SP, 08470-210",11913128888,https://wa.me/5511913128888,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:30:23
+Regina Espaço Beleza Fashion,"
+R. Vicente Guglielmi, 206 - Cidade Tiradentes, São Paulo - SP, 08470-380",1125161192,https://wa.me/551125161192,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:30:31
+Studio da may,"
+R. Arnaldo Bonaventura, 369 - Cidade Tiradentes, São Paulo - SP, 08470-210",11988513549,https://wa.me/5511988513549,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:30:38
+Studio Dy Liso Radiante,"
+R. Arnaldo Bonaventura, 369 - Cidade Tiradentes, São Paulo - SP, 08470-210",11948569745,https://wa.me/5511948569745,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:30:55
+Espaço da Beleza Jany,"
+Rua Visconde de Mayrink, 104 - Cidade Tiradentes, São Paulo - SP, 08471-760",11948486634,https://wa.me/5511948486634,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:31:04
+STUDIO DA NAYY,"
+Tv. Jean Barriere - Cidade Tiradentes, São Paulo - SP, 08473-554",11916667460,https://wa.me/5511916667460,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:31:13
+Jm Beauty Space,"
+Rua Aquitânia, 67 - Cidade Tiradentes, São Paulo - SP, 08470-320",11998957808,https://wa.me/5511998957808,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:31:41
+Escova de seda,"
+Av. dos Metalúrgicos, 1477 - Cidade Tiradentes, São Paulo - SP, 08471-000",11969697103,https://wa.me/5511969697103,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:31:50
+STUDIO DELLAS,"
+Av. Luiz José Costa, 264 - Cidade Tiradentes, São Paulo - SP, 08471-330",11999212728,https://wa.me/5511999212728,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:32:04
+Studio Rosana Arty,"
+R. Pau Jacaré, 11 - Cidade Tiradentes, São Paulo - SP, 08485-070",11951222793,https://wa.me/5511951222793,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:32:13
+Studio Beleza K,"
+Av. dos Metalúrgicos, 2212 - loja b - Cidade Tiradentes, São Paulo - SP, 08471-000",11999653645,https://wa.me/5511999653645,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:32:21
+Ateliê da Beleza,"
+R. Sen. Nelson Carneiro, 366 - Cidade Tiradentes, São Paulo - SP, 08485-300",11967283321,https://wa.me/5511967283321,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:32:39
+Espaço Gil,"
+R. Ernesto Cerreti, 408 - Cidade Tiradentes, São Paulo - SP, 08470-220",11952937754,https://wa.me/5511952937754,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:32:48
+Beleza das Unhas,"
+R. João Porta, 116 - Cidade Tiradentes, São Paulo - SP, 08471-550",11947318836,https://wa.me/5511947318836,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:32:55
+Arrazo's Studio de Beleza,"
+R. Pres. Oscár Benavides, 14 - Cidade Tiradentes, São Paulo - SP, 08471-250",11962899565,https://wa.me/5511962899565,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:33:05
+Salao De Beleza Manolos Style,"
+Av. Leandro, 97 - Cidade Tiradentes, São Paulo - SP, 08471-200",1122820919,https://wa.me/551122820919,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:33:16
+Studio Tami Moreira,"
+R. dos Têxteis, 2374 - Cidade Tiradentes, São Paulo - SP, 08490-600",11960285879,https://wa.me/5511960285879,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:33:24
+Studio Capilar Espaço Bella,"
+Rua Antônio Giannullo, 14 - Cidade Tiradentes, São Paulo - SP, 08471-540",11948982161,https://wa.me/5511948982161,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:33:50
+Studio Rafaela Melo,"
+R. Arnaldo Bonaventura, 369 - Cidade Tiradentes, São Paulo - SP, 08470-210",11960340445,https://wa.me/5511960340445,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:33:56
+Studio Renew,"
+R. Arnaldo Bonaventura, 7 - Cidade Tiradentes, São Paulo - SP, 08470-210",11960647875,https://wa.me/5511960647875,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:34:04
+Studio Brenda Nuness,"
+R. Arnaldo Bonaventura, 369 - Cidade Tiradentes, São Paulo - SP, 08470-210",11959340698,https://wa.me/5511959340698,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:34:11
+Studio Ingrid Macedo Lash Designer | CÍLIOS | SOBRANCELHA | LÁBIOS | UNHA,"
+R. Eng. Carlo Grazia, 135 - Cidade Tiradentes, São Paulo - SP, 08475-410",11985366325,https://wa.me/5511985366325,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:34:18
+Salão Fran Tavares,"
+R. Rafael Della Mônica, 25A - Cidade Tiradentes, São Paulo - SP, 08470-490",11975986402,https://wa.me/5511975986402,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:34:38
+Studio Dona Onça,"
+R. José Francisco Brandão, 413 - Cidade Tiradentes, São Paulo - SP, 08470-790",11977271255,https://wa.me/5511977271255,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:34:44
+Val Fashion Hair,"
+R. Sara Kubitscheck, 172 - Cidade Tiradentes, São Paulo - SP, 08474-000",1122822058,https://wa.me/551122822058,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:34:50
+JK salão de Cabelereiro e Studio de Tatuagem,"
+R. René de Toledo, 127 - Cidade Tiradentes, São Paulo - SP, 08471-740",11942100765,https://wa.me/5511942100765,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:34:57
+Artur barbearia,"
+R. Rafael Della Mônica, 85 - Cidade Tiradentes, São Paulo - SP, 08470-480",11982371326,https://wa.me/5511982371326,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:35:03
+Studio Rebeca Rodrigues,"
+R. Apóstolo André, 87 - setor g - Cidade Tiradentes, São Paulo - SP, 08475-550",13991738379,https://wa.me/5513991738379,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:35:26
+Studio Vivian Ferreira,"
+Rua Eduardo Sanchez, 1130 - Cidade Tiradentes, São Paulo - SP, 08475-180",11973573653,https://wa.me/5511973573653,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:35:33
+Esmalteria Rosa do Oriente,"
+R. Paulo Menkitz, 6 - Cidade Tiradentes, São Paulo - SP, 08470-235",11968465392,https://wa.me/5511968465392,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:35:47
+Beleza Fashion,"
+R. Francisco José Viana, 669 - Cidade Tiradentes, São Paulo - SP, 08471-533",8531033383,https://wa.me/558531033383,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:35:57
+Studio Gabrielly Aguiar,"
+R. Rei Davi, 30 - Cidade Tiradentes, São Paulo - SP, 08471-730",11972133949,https://wa.me/5511972133949,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:36:14
+Studiofashionmadames,"
+R. Ernesto Cerreti, 105 - Cidade Tiradentes, São Paulo - SP, 08470-220",11981560039,https://wa.me/5511981560039,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:36:38
+Studio Vanessa Vieira,"
+R. Sara Kubitscheck, 889 - sobreloja - Cidade Tiradentes, São Paulo - SP, 08474-220",11983334652,https://wa.me/5511983334652,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:36:47
+Salão Denise,"
+R. Milton Vargas da Silva, 39 - Cidade Tiradentes, São Paulo - SP, 08471-070",1122827251,https://wa.me/551122827251,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:36:55
+Espaço Beleza Center,"
+R. Apóstolo Simão Pedro, 417 - Cidade Tiradentes, São Paulo - SP, 08475-260",11932020862,https://wa.me/5511932020862,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:37:04
+Salão de Beleza da Mary Santos,"
+R. Alexandre Davidenko, 28 - Cidade Tiradentes, São Paulo - SP, 08473-592",11984360949,https://wa.me/5511984360949,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:37:11
+Stylus Hair,"
+R. dos Têxteis, 752 - Cidade Tiradentes, São Paulo - SP, 08490-600",11983613763,https://wa.me/5511983613763,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:37:18
+Gaby's Fashion Hair,"
+Rua Carlos Delocco, 17 - Cidade Tiradentes, São Paulo - SP, 08471-180",11987316263,https://wa.me/5511987316263,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:37:28
+Beleza Afrodite,"
+Av. Leandro, 86 - sala 04 - Cidade Tiradentes, São Paulo - SP, 08471-200",11975592278,https://wa.me/5511975592278,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:37:55
+Cida e Gisleine Hair,"
+R. Pres. Oscár Benavides, 20 - Cidade Tiradentes, São Paulo - SP, 08471-250",1122823630,https://wa.me/551122823630,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:38:01
+Studio Beatriz Martins,"
+R. Arnaldo Bonaventura, 491 - Cidade Tiradentes, São Paulo - SP, 08470-210",11946371274,https://wa.me/5511946371274,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:38:10
+Leninha Salão de Beleza,"
+R. Milton Vargas da Silva, 18 - Cidade Tiradentes, São Paulo - SP, 08471-070",11997358334,https://wa.me/5511997358334,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:38:18
+Salão Espaço Mulher,"
+R. Rafael Della Mônica, 19 - Cidade Tiradentes, São Paulo - SP, 08470-480",11957462117,https://wa.me/5511957462117,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:38:26
+Salão de Beleza Ediane Horrana,"
+Av. Leandro, 380c - Cidade Tiradentes, São Paulo - SP, 08471-200",11987751081,https://wa.me/5511987751081,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:38:35
+Espaços Duas Irmãs,"
+R. Moisés de Corena, 1227 - Cidade Tiradentes, São Paulo - SP, 08475-170",11969693294,https://wa.me/5511969693294,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:39:07
+Salão de Beleza - Lu Pires Estética e Beleza,"
+R. Sen. Nelson Carneiro, 59 - Cidade Tiradentes, São Paulo - SP, 08485-300",11949559086,https://wa.me/5511949559086,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:39:18
+Thais Fashion Hair,"
+Av. dos Metalúrgicos, 642 - Cidade Tiradentes, São Paulo - SP, 08471-000",11998664796,https://wa.me/5511998664796,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:39:27
+Studio Onix,"
+R. dos Têxteis, 830 - Cidade Tiradentes, São Paulo - SP, 08490-600",11963800261,https://wa.me/5511963800261,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:39:32
+G Exellence,"
+R. Francisco José Viana, 473 - Cidade Tiradentes, São Paulo - SP, 08471-533",11996639285,https://wa.me/5511996639285,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:39:42
+News salão de beleza,"
+R. Fernando Ganga, 57 - Cidade Tiradentes, São Paulo - SP, 08471-470",1122853056,https://wa.me/551122853056,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:39:49
+Studio Paty Depiladora,"
+R. Arnaldo Bonaventura, 369 - Cidade Tiradentes, São Paulo - SP, 08470-210",11982356708,https://wa.me/5511982356708,salão de beleza,São Paulo,Cidade Tiradentes,2025-08-14 14:39:57
+Franciely Alves - Sobrancelhas | Lábios | Cursos em SP,"
+R. Alfredo Moreira Pinto, 338 - Itaim Paulista, São Paulo - SP, 08110-220",11985279960,https://wa.me/5511985279960,salão de beleza,São Paulo,Itaim Paulista,2025-08-14 15:29:25
+Extensão de Cílios | Itaim Paulista SP,"
+Rua Tibúrcio de Sousa, 1000 - Itaim Paulista, São Paulo - SP, 08140-000",11962080737,https://wa.me/5511962080737,salão de beleza,São Paulo,Itaim Paulista,2025-08-14 15:29:39
+Salão Divina Conquista II | Beleza no Itaim Paulista,"
+Rua Tibúrcio de Sousa, 1771 - Itaim Paulista, São Paulo - SP, 08140-000",11993621624,https://wa.me/5511993621624,salão de beleza,São Paulo,Itaim Paulista,2025-08-14 15:29:49
+Salão de Beleza em Itaim Paulista - Angelo's Salon - Cabelo & Estetica,"
+R. Jacareana, 12C - sala 2 - Itaim Paulista, São Paulo - SP, 08121-425",11958350112,https://wa.me/5511958350112,salão de beleza,São Paulo,Itaim Paulista,2025-08-14 15:30:11
+Francisscabeleireiros,"
+Rua Tibúrcio de Sousa, 854 - Itaim Paulista, São Paulo - SP, 08140-000",11997622849,https://wa.me/5511997622849,salão de beleza,São Paulo,Itaim Paulista,2025-08-14 15:30:21
+Creuza Silva Estudio Beauty,"
+Rua Itaim, 667 - Itaim Paulista, São Paulo - SP, 08110-130",11951744994,https://wa.me/5511951744994,salão de beleza,São Paulo,Itaim Paulista,2025-08-14 15:31:07
+Studio de Beleza Cravo & Rosa,"
+Rua Tibúrcio de Sousa, 2668 - Itaim Paulista, São Paulo - SP, 08140-000",11980120634,https://wa.me/5511980120634,salão de beleza,São Paulo,Itaim Paulista,2025-08-14 15:31:25
+Villa´s Professional Hair Care especialista em tratamentos,"
+R. Alfredo Moreira Pinto, nº 85 - Itaim Paulista, São Paulo - SP, 08110-220",11954973880,https://wa.me/5511954973880,salão de beleza,São Paulo,Itaim Paulista,2025-08-14 15:31:39
+Extensão de Cílios Itaim Paulista SP,"
+R. Mário Pilati, 23a - Jardim Benfica, São Paulo - SP, 08140-528",11933166540,https://wa.me/5511933166540,salão de beleza,São Paulo,Itaim Paulista,2025-08-14 15:31:48
+Espaço Bella em São Paulo,"
+R. Rafael Monteiro Valeiro, 11 - Itaim Paulista, São Paulo - SP, 08140-020",11952763807,https://wa.me/5511952763807,salão de beleza,São Paulo,Itaim Paulista,2025-08-14 15:31:55
+Odair Cabeleireiros,"
+Rua Tibúrcio de Sousa, 84 - Itaim Paulista, São Paulo - SP, 08140-000",1129632187,https://wa.me/551129632187,salão de beleza,São Paulo,Itaim Paulista,2025-08-14 15:32:05
+Salão de beleza Evanice Moura,"
+R. Guaianases, 1513 - casa - Campos Elíseos, São Paulo - SP, 01204-000",11982121999,https://wa.me/5511982121999,salão de beleza,São Paulo,Guaianases,2025-08-14 17:24:13
+Salão de Beleza em Guaianases | Studio Jhenny Carvalho,"
+R. Jerônimo Dias Ribeiro, 312 - Jardim São Paulo, São Paulo - SP, 08461-560",11967007533,https://wa.me/5511967007533,salão de beleza,São Paulo,Guaianases,2025-08-14 17:24:29
+"Studio Meluzz - Salão de Cabeleireiros, Guaianases","
+R. Otelo Augusto Ribeiro, 658 - Guaianases, São Paulo - SP, 08460-000",1125553334,https://wa.me/551125553334,salão de beleza,São Paulo,Guaianases,2025-08-14 17:24:36
+"La Femme Escola de Beleza em Guaianazes: Curso Cabelereiro, Barbeiro, Manicure, Sobrancelhas, Cilios","
+R. Santa Sabina, 345 - Guaianases, São Paulo - SP, 08412-030",1125549001,https://wa.me/551125549001,salão de beleza,São Paulo,Guaianases,2025-08-14 17:24:44
+Di Beleza e Design,"
+R. Guaianases, 1013 - Campos Elíseos, São Paulo - SP, 01204-003",1133619556,https://wa.me/551133619556,salão de beleza,São Paulo,Guaianases,2025-08-14 17:25:06
+Denise Cabeleireiros,"
+R. Otelo Augusto Ribeiro, n°203 - Guaianases, São Paulo - SP, 08412-000",11989007367,https://wa.me/5511989007367,salão de beleza,São Paulo,Guaianases,2025-08-14 17:25:24
+MIRIÃ CABELEIREIROS,"
+Av. Miguel Achiole da Fonseca, 512 A - Guaianases, São Paulo - SP, 08461-110",11998340813,https://wa.me/5511998340813,salão de beleza,São Paulo,Guaianases,2025-08-14 17:25:39
+Cor e Corte Salão de Beleza,"
+R. Carvalho de Araújo, 01 A - Guaianases, São Paulo - SP, 08412-020",11974421500,https://wa.me/5511974421500,salão de beleza,São Paulo,Guaianases,2025-08-14 17:25:46
+Stúdio de Beleza G&N,"
+R. Gen. Americano Freire, 173 - Guaianases, São Paulo - SP, 08440-300",11985440132,https://wa.me/5511985440132,salão de beleza,São Paulo,Guaianases,2025-08-14 17:25:55
+Naiara Silva Studio,"
+Av. Nordestina, 5500 - Guaianases, São Paulo - SP, 08431-410",11959018810,https://wa.me/5511959018810,salão de beleza,São Paulo,Guaianases,2025-08-14 17:26:37
+Marques Cabelos,"
+R. João de Siqueira Afonso, 589 - Guaianases, São Paulo - SP, 08452-000",11961603679,https://wa.me/5511961603679,salão de beleza,São Paulo,Guaianases,2025-08-14 17:27:29
+Sthe Karol Studio de Beleza,"
+Estr. Nossa Sra. da Fonte, 5034 - Guaianases, São Paulo - SP, 08410-440",11992536800,https://wa.me/5511992536800,salão de beleza,São Paulo,Guaianases,2025-08-14 17:28:28
+Studio Jaiane Vieira Beauty,"
+R. Macabu, 267 - Guaianases, São Paulo - SP, 08411-470",11976481838,https://wa.me/5511976481838,salão de beleza,São Paulo,Guaianases,2025-08-14 17:28:37
+Bioma Urbi Afro - Hair SPA,"
+R. Serra dos Cristais, 43 - guaianases, São Paulo - SP, 08441-310",11957303951,https://wa.me/5511957303951,salão de beleza,São Paulo,Guaianases,2025-08-14 17:28:43
+Atelier da Beleza,"
+Rua Thomaz Orsolin, 242 - Guaianases, São Paulo - SP, 08441-105",11946122878,https://wa.me/5511946122878,salão de beleza,São Paulo,Guaianases,2025-08-14 17:28:53
+Thainá Alves Beauty Concept,"
+R. Otelo Augusto Ribeiro, 786 B - Guaianases, São Paulo - SP, 08412-000",11949717014,https://wa.me/5511949717014,salão de beleza,São Paulo,Guaianases,2025-08-14 17:29:00
+Studio Suelen Moll,"
+R. Gen. Americano Freire, 173 - sala 5 - Guaianases, São Paulo - SP, 08440-300",11939254400,https://wa.me/5511939254400,salão de beleza,São Paulo,Guaianases,2025-08-14 17:29:05
+7 Girassóis - salão de estética,"
+R. Arroio Sarandi, 336 - Guaianases, São Paulo - SP, 08485-460",11954784226,https://wa.me/5511954784226,salão de beleza,São Paulo,Guaianases,2025-08-14 17:29:36
+Espaço Queen Lauany Maquiagens,"
+R. João Nepomuceno Castro, 201 - Guaianases, São Paulo - SP, 08490-180",11989965275,https://wa.me/5511989965275,salão de beleza,São Paulo,Guaianases,2025-08-14 17:29:57
+Diva's Salão de Beleza,"
+Estr. do Lageado Velho, 276 - Guaianases, São Paulo - SP, 08451-000",11994004611,https://wa.me/5511994004611,salão de beleza,São Paulo,Guaianases,2025-08-14 17:30:39
+Salão do Teto,"
+Rua Antônio Thadeo, 618 - Guaianases, São Paulo - SP, 08450-160",11977096295,https://wa.me/5511977096295,salão de beleza,São Paulo,Guaianases,2025-08-14 17:30:55
+Helena mariano studio nails,"
+R. Arara Piranga, 186 - Guaianases, São Paulo - SP, 08441-191",11964676530,https://wa.me/5511964676530,salão de beleza,São Paulo,Guaianases,2025-08-14 17:31:10
+Beleza Pura,"
+Av. Nordestina, 5972 A - Guaianases, São Paulo - SP, 08032-000",11977271026,https://wa.me/5511977271026,salão de beleza,São Paulo,Guaianases,2025-08-14 17:31:17
+Spaco_RRBelleza,"
+R. Ayrton Senna, 121 - Guaianases, São Paulo - SP, 08466-001",11969938561,https://wa.me/5511969938561,salão de beleza,São Paulo,Guaianases,2025-08-14 17:31:28
+Aquila Torres beauty Studio,"
+R. Raul Seixas - Guaianases, São Paulo - SP, 08466-010",11978850270,https://wa.me/5511978850270,salão de beleza,São Paulo,Guaianases,2025-08-14 17:31:51
+Josy Fashion Cabeleireira,"
+R. Tomé Málio, 451 - Guaianases, São Paulo - SP, 08420-000",1120718005,https://wa.me/551120718005,salão de beleza,São Paulo,Guaianases,2025-08-14 17:32:02
+Well Arte Unissex Thaty única,"
+R. Nanci Ackel, 08 - Guaianases, São Paulo - SP, 08431-690",11981686318,https://wa.me/5511981686318,salão de beleza,São Paulo,Guaianases,2025-08-14 17:32:08
+Studio La vie est Belle,"
+R. Brg. Hardman, 349 - Guaianases, São Paulo - SP, 08440-280",11985575813,https://wa.me/5511985575813,salão de beleza,São Paulo,Guaianases,2025-08-14 17:32:16
+Studio Afrodite,"
+R. Prof. Tadeu, 9 - Guaianases, São Paulo - SP, 08411-300",11939077394,https://wa.me/5511939077394,salão de beleza,São Paulo,Guaianases,2025-08-14 17:32:29
+Espaço da Van,"
+R. Santo Antônio da Água Fria, 181 - Guaianases, São Paulo - SP, 08431-720",11954366691,https://wa.me/5511954366691,salão de beleza,São Paulo,Guaianases,2025-08-14 17:32:38
+Studio Raphaela Muniz,"
+R. Gen. Americano Freire, 409 - Guaianases, São Paulo - SP, 08440-300",11966073082,https://wa.me/5511966073082,salão de beleza,São Paulo,Guaianases,2025-08-14 17:33:16
+Studio Alana Diniz - Encanto da beleza,"
+Rua Padre Dictinio de La Parte Abia, 606 - Guaianases, São Paulo - SP, 08450-430",11954694181,https://wa.me/5511954694181,salão de beleza,São Paulo,Guaianases,2025-08-14 17:33:25
+Studio Alana Diniz - Encanto da beleza,"
+Rua Padre Dictinio de La Parte Abia, 606 - Guaianases, São Paulo - SP, 08450-430",11954694181,https://wa.me/5511954694181,salão de beleza,São Paulo,Guaianases,2025-08-14 17:33:33
+Espaço Juliana Carvalho,"
+R. Gravaçu, 8 - Guaianases, São Paulo - SP, 08461-130",11911239569,https://wa.me/5511911239569,salão de beleza,São Paulo,Guaianases,2025-08-14 17:33:59
+A luz do Olhar,"
+Estr. Itaquera Guaianazes, 2448 - Guaianases, São Paulo - SP, 08420-000",11937675625,https://wa.me/5511937675625,salão de beleza,São Paulo,Guaianases,2025-08-14 17:34:09
+Studio Tawane Silva,"
+R. Wilma Flôr, 384 - Guaianases, São Paulo - SP, 08470-440",11933341921,https://wa.me/5511933341921,salão de beleza,São Paulo,Guaianases,2025-08-14 17:34:19
+Studio Tauane Lucy - cílios em Guaianases zl,"
+Praça Amianto, 30 - Vila Lourdes, São Paulo - SP, 08410-370",11913218453,https://wa.me/5511913218453,salão de beleza,São Paulo,Guaianases,2025-08-14 17:34:37
+Studio Débora Batista,"
+Estr. do Lageado Velho, 30 - Guaianases, São Paulo - SP, 08451-000",11992478892,https://wa.me/5511992478892,salão de beleza,São Paulo,Guaianases,2025-08-14 17:34:47
+Estetica Carol Aguiar & Esmalteria Camila Aguiar,"
+Rua gra, Rua Francisco Bitancourt, 653 - Guaianases, São Paulo - SP, 08431-120",11998446800,https://wa.me/5511998446800,salão de beleza,São Paulo,Guaianases,2025-08-14 17:34:53
