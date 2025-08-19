@@ -1,6 +1,6 @@
 levantamentos recentes:
 
-Grajaú
+Grajaú >ok
 
 Jardim Ângela
 
@@ -18,17 +18,17 @@ Brasilândia
 
 Campo Limpo
 
-Itaquera
+Itaquera >ok
 
-São Miguel Paulista
+São Miguel Paulista >ok
 
 Vila Jacuí
 
-Itaim Paulista
+Itaim Paulista >ok
 
 Cidade Tiradentes
 
-Guaianases
+Guaianases >ok
 
 São Mateus
 

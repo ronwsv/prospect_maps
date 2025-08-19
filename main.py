@@ -12,7 +12,7 @@ import re
 # Configurações
 PALAVRA_CHAVE = "salão de beleza"  # Altere para a palavra-chave desejada
 CIDADE = "São Paulo"         # Altere para a cidade desejada
-BAIRRO = "Guaianases"                  # Altere para o bairro desejado ou deixe vazio
+BAIRRO = "Cidade Ademar"                  # Altere para o bairro desejado ou deixe vazio
 NUM_PAGINAS = 10             # Quantidade de "rolagens" para buscar mais resultados
 
 def extrair_numero_whatsapp(telefone):
@@ -23,19 +23,18 @@ def extrair_numero_whatsapp(telefone):
     # Remove tudo exceto dígitos
     numero = re.sub(r'\D', '', telefone)
     
-    # Validação mais rigorosa para números brasileiros
-        # Remove zeros à esquerda
-        numero = numero.lstrip('0')
-        # Garante que começa com DDI 55 (Brasil)
-        if not numero.startswith('55'):
-            numero = '55' + numero
-        # Remove DDI duplicado se houver
-        while numero.startswith('5555'):
-            numero = '55' + numero[4:]
-        # Só aceita números entre 12 e 15 dígitos (padrão internacional)
-        if 12 <= len(numero) <= 15:
-            return numero, f"https://wa.me/{numero}"
-        return '', ''
+    # Remove zeros à esquerda
+    numero = numero.lstrip('0')
+    # Garante que começa com DDI 55 (Brasil)
+    if not numero.startswith('55'):
+        numero = '55' + numero
+    # Remove DDI duplicado se houver
+    while numero.startswith('5555'):
+        numero = '55' + numero[4:]
+    # Só aceita números entre 12 e 15 dígitos (padrão internacional)
+    if 12 <= len(numero) <= 15:
+        return numero, f"https://wa.me/{numero}"
+    return '', ''
 
 def main():
 
