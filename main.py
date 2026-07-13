@@ -11,9 +11,9 @@ import re
 
 # Configurações
 PALAVRA_CHAVE = "salão de beleza"  # Altere para a palavra-chave desejada
-CIDADE = "São Paulo"         # Altere para a cidade desejada
-BAIRRO = "Cidade Ademar"                  # Altere para o bairro desejado ou deixe vazio
-NUM_PAGINAS = 10             # Quantidade de "rolagens" para buscar mais resultados
+CIDADE = "Sorocaba"         # Altere para a cidade desejada
+BAIRRO = "Jardim Santa Rosa"                  # Altere para o bairro desejado ou deixe vazio
+NUM_PAGINAS = 15             # Quantidade de "rolagens" para buscar mais resultados
 
 def extrair_numero_whatsapp(telefone):
     """Extrai número limpo e gera link do WhatsApp"""
